@@ -1,0 +1,12 @@
+.env
+
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+SUNUM-NOTLARI.md
+
+*.log
+*.bak
+*.tmp
