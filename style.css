@@ -1,0 +1,151 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #222222;
+}
+
+.ust-menu {
+    background-color: #1f3a5f;
+    padding: 12px 20px;
+}
+
+.ust-menu a {
+    color: #ffffff;
+    text-decoration: none;
+    margin-right: 18px;
+}
+
+.ust-menu a:hover {
+    text-decoration: underline;
+}
+
+.ust-menu .logo {
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.sayfa {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 10px 20px 40px 20px;
+}
+
+.mesaj {
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #cccccc;
+}
+
+.mesaj.basari {
+    background-color: #e6f4e6;
+    border-color: #6fbf6f;
+}
+
+.mesaj.hata {
+    background-color: #fbe9e9;
+    border-color: #d77;
+}
+
+.bos {
+    color: #555555;
+    font-style: italic;
+}
+
+.not {
+    color: #555555;
+    font-size: 14px;
+}
+
+.arama,
+.filtreler {
+    border: 1px solid #cccccc;
+    padding: 10px;
+    margin-bottom: 15px;
+}
+
+.filtreler label {
+    display: inline-block;
+    margin-right: 10px;
+    margin-bottom: 8px;
+}
+
+.filtreler input,
+.filtreler select {
+    display: block;
+    width: 140px;
+}
+
+.ilan-listesi {
+    overflow: hidden;
+}
+
+.ilan-karti {
+    float: left;
+    width: 290px;
+    min-height: 250px;
+    margin: 0 10px 10px 0;
+    padding: 10px;
+    border: 1px solid #cccccc;
+}
+
+.ilan-karti h3 {
+    margin-top: 0;
+    font-size: 17px;
+}
+
+.ilan-karti p {
+    margin: 5px 0;
+}
+
+.fiyat {
+    font-weight: bold;
+    color: #1f3a5f;
+}
+
+#favori-listesi .ilan-karti {
+    display: none;
+}
+
+.form {
+    max-width: 450px;
+}
+
+.form label {
+    display: block;
+    margin-top: 10px;
+}
+
+.form input,
+.form textarea,
+.form select {
+    width: 100%;
+    padding: 5px;
+    box-sizing: border-box;
+}
+
+.form button {
+    margin-top: 15px;
+}
+
+.detay table {
+    border-collapse: collapse;
+    margin-bottom: 15px;
+}
+
+.detay th,
+.detay td {
+    border: 1px solid #cccccc;
+    padding: 6px 10px;
+    text-align: left;
+    vertical-align: top;
+}
+
+.detay th {
+    background-color: #f2f2f2;
+    width: 140px;
+}
+
+button.sil {
+    color: #b00000;
+}

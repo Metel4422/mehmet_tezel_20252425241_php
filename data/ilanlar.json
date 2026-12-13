@@ -1,0 +1,74 @@
+[
+    {
+        "id": "675b9c1a2f001",
+        "baslik": "Balçova'da Metroya Yakın 3 Odalı Daire",
+        "aciklama": "Site içinde, asansörlü, otoparklı daire. Metro durağına 5 dakika yürüme mesafesinde.",
+        "fiyat": 4250000,
+        "il": "İzmir",
+        "ilce": "Balçova",
+        "metrekare": 120,
+        "oda_sayisi": 3,
+        "emlak_turu": "Daire",
+        "durum": "Satılık"
+    },
+    {
+        "id": "675b9c1a2f002",
+        "baslik": "Bornova'da Öğrenciye Uygun Kiralık Daire",
+        "aciklama": "Üniversiteye yakın, eşyalı, doğalgaz kombili 2 odalı daire.",
+        "fiyat": 18000,
+        "il": "İzmir",
+        "ilce": "Bornova",
+        "metrekare": 90,
+        "oda_sayisi": 2,
+        "emlak_turu": "Daire",
+        "durum": "Kiralık"
+    },
+    {
+        "id": "675b9c1a2f003",
+        "baslik": "Urla'da Havuzlu Müstakil Villa",
+        "aciklama": "Geniş bahçeli, özel havuzlu, deniz manzaralı villa.",
+        "fiyat": 18500000,
+        "il": "İzmir",
+        "ilce": "Urla",
+        "metrekare": 280,
+        "oda_sayisi": 5,
+        "emlak_turu": "Villa",
+        "durum": "Satılık"
+    },
+    {
+        "id": "675b9c1a2f004",
+        "baslik": "Karşıyaka Sahile Yakın Satılık Daire",
+        "aciklama": "Sahile 300 metre, ara kat, güney cepheli 3 odalı daire.",
+        "fiyat": 6900000,
+        "il": "İzmir",
+        "ilce": "Karşıyaka",
+        "metrekare": 135,
+        "oda_sayisi": 3,
+        "emlak_turu": "Daire",
+        "durum": "Satılık"
+    },
+    {
+        "id": "675b9c1a2f005",
+        "baslik": "Narlıdere'de Kiralık 1 Odalı Daire",
+        "aciklama": "Yeni binada, tek kişi veya çift için uygun küçük daire.",
+        "fiyat": 14500,
+        "il": "İzmir",
+        "ilce": "Narlıdere",
+        "metrekare": 65,
+        "oda_sayisi": 1,
+        "emlak_turu": "Daire",
+        "durum": "Kiralık"
+    },
+    {
+        "id": "675b9c1a2f006",
+        "baslik": "Güzelbahçe'de İmarlı Satılık Arsa",
+        "aciklama": "Konut imarlı, yola cepheli, deniz manzaralı arsa.",
+        "fiyat": 7500000,
+        "il": "İzmir",
+        "ilce": "Güzelbahçe",
+        "metrekare": 500,
+        "oda_sayisi": 0,
+        "emlak_turu": "Arsa",
+        "durum": "Satılık"
+    }
+]
